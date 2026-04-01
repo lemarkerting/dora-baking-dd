@@ -3,19 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DDK Bakery</title>
+<title>Dora Baking DDK</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
 
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
 }
 
+/* BODY */
 body {
   color: white;
   overflow: hidden;
+  font-family: 'Poppins', sans-serif;
 }
 
 /* VIDEO BACKGROUND */
@@ -28,12 +32,12 @@ body {
   object-fit: cover;
 }
 
-/* DARK OVERLAY */
+/* OVERLAY */
 .overlay {
   position: absolute;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.6);
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7));
   display: flex;
   justify-content: center;
   align-items: center;
@@ -43,28 +47,44 @@ body {
 /* CONTENT */
 .content {
   animation: fadeIn 2s ease-in;
+  max-width: 600px;
 }
 
-.content h1 {
-  font-size: 3rem;
-  margin-bottom: 15px;
+/* BRAND TITLE */
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
 }
 
-.content p {
+.brand span {
+  color: #ffb347;
+}
+
+/* TAGLINE */
+.tagline {
+  margin-top: 15px;
   font-size: 1.2rem;
-  margin-bottom: 25px;
+  color: #ddd;
 }
 
 /* BUTTON */
 .btn {
-  padding: 15px 30px;
-  background: #ff7b00;
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 30px;
+  background: linear-gradient(45deg, #ff7b00, #ffb347);
   border: none;
   color: white;
   font-size: 16px;
-  border-radius: 5px;
+  border-radius: 30px;
   cursor: pointer;
   text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
 }
 
 /* ANIMATION */
@@ -77,17 +97,27 @@ body {
 
 <body>
 
-<!-- VIDEO -->
+<!-- 🔥 BAKING STYLE VIDEO -->
 <video autoplay muted loop id="bg-video">
-  <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+  <source src="https://assets.mixkit.co/videos/preview/mixkit-baker-preparing-bread-dough-4375-large.mp4" type="video/mp4">
 </video>
 
 <!-- CONTENT -->
 <div class="overlay">
   <div class="content">
-    <h1>Dora Baking (DDK)</h1>
-    <p>Fresh Cakes • Bread • Muffins • Cupcakes</p>
-    <a href="https://wa.me/27700000000" class="btn">Order Now</a>
+    
+    <h1 class="brand">
+      Dora Baking <span>DDK</span>
+    </h1>
+
+    <p class="tagline">
+      Freshly baked with love • Cakes • Bread • Muffins • Cupcakes
+    </p>
+
+    <a href="https://wa.me/27700000000" class="btn">
+      Order Now
+    </a>
+
   </div>
 </div>
 
